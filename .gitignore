@@ -1,0 +1,9 @@
+.env
+.env.*
+modelos/
+bitacora/
+salidas/
+paquete/
+.venv/
+conversion/
+__pycache__/

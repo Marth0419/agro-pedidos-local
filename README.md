@@ -16,21 +16,21 @@ Proyecto de la Unidad 5, *Intel AI for Future Workforce – Agentic AI* (INFOTEC
 
 Probado en Windows 11, Python 3.14, Intel Core Ultra 7 258V con gráfica Arc 140V y 32 GB de RAM. Necesitas Python 3.13 o 3.14.
 
-**1. Descarga este repositorio** (botón *Code* → *Download ZIP*), extráelo, abre una terminal en la carpeta y comprueba que está completo (solo usa Python, todavía no hay que instalar nada):
+**1. Descarga este repositorio** (botón *Code* → *Download ZIP*), extráelo, abre una terminal en la carpeta y comprueba que está completo (solo usa Python, todavía no hay que instalar nada). Si tu equipo no reconoce `py`, escribe `python`:
 ```
-python scripts\verificar.py
+py scripts\verificar.py
 ```
 
 **2. Instala el agente**
 ```
-python -m venv .venv
+py -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
 **3. Descarga y convierte el modelo** (una sola vez, unos 3.5 GB de descarga). El modelo **no** viene en el repositorio. Se usa un entorno aparte porque el agente no necesita estas librerías para funcionar:
 ```
-python -m venv conversion
+py -m venv conversion
 conversion\Scripts\activate
 pip install -r requirements-convertir.txt
 opt_in_out --opt_out

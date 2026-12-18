@@ -1,0 +1,35 @@
+sku,producto,presentacion,precio,existencias,alias
+ALI-001,Alfalfa achicalada,Paca ~25 kg,230,120,"pastura, alfalfa, paca de alfalfa"
+ALI-002,Rastrojo de maíz,Paca ~20 kg,75,200,"rastrojo, zacate de maíz"
+ALI-003,Avena achicalada,Paca ~20 kg,140,0,"avena, paca de avena"
+ALI-004,Concentrado engorda bovino 14 %,Bulto 40 kg,430,60,"alimento de engorda, el de 14"
+ALI-005,Concentrado lechero 18 %,Bulto 40 kg,470,45,"lechero, el de 18"
+ALI-006,Maíz rolado,Bulto 40 kg,340,35,"maíz quebrado, rolado"
+ALI-007,Sorgo molido,Bulto 40 kg,310,25,"milo, sorgo molido"
+ALI-008,Salvado de trigo,Bulto 30 kg,270,18,"salvado, afrecho"
+ALI-009,Melaza,Cubeta 20 L,260,12,"miel de caña, melaza"
+ALI-010,Sal mineral para bovinos,Bulto 25 kg,390,30,"mineral, sal mineralizada"
+ALI-011,Sal en grano,Bulto 25 kg,140,40,"sal de grano, sal común"
+ALI-012,Bloque de sal mineral,Pieza 20 kg,220,6,"piedra de sal, block de sal"
+ALI-013,Alimento iniciador para pollo,Bulto 40 kg,560,10,"iniciador, alimento de pollito"
+ALI-014,Alimento engorda para cerdo,Bulto 40 kg,495,14,"alimento de puerco, engorda de cerdo"
+ALI-015,Alimento para caballo,Bulto 25 kg,410,8,alimento de caballo
+ALI-016,Croqueta para perro adulto,Bulto 25 kg,690,9,"croqueta, alimento de perro"
+ALI-017,Alimento para borrego y cabra 16 %,Bulto 40 kg,450,4,"alimento de borrego, de chivas"
+SEM-001,Semilla de maíz forrajero híbrido,Bolsa 20 kg,3450,15,"semilla de maíz, híbrido"
+SEM-002,Semilla de sorgo forrajero,Bulto 20 kg,1150,10,semilla de sorgo
+SEM-003,Semilla de avena forrajera,Bulto 25 kg,480,20,semilla de avena
+SEM-004,Semilla de ryegrass anual,Bulto 25 kg,1550,3,"ryegrass, ballico"
+SEM-005,Semilla de alfalfa,Kilo,260,40,semilla de alfalfa
+MED-001,Ivermectina 1 % inyectable,Frasco 500 mL,380,3,"ivermectina, desparasitante inyectable"
+MED-002,Oxitetraciclina de larga acción,Frasco 250 mL,320,10,"oxitetra, terramicina"
+MED-003,Penicilina con estreptomicina,Frasco 5 millones UI,95,25,"penicilina, peni-estrepto"
+MED-004,"Vitaminas A, D y E inyectables",Frasco 250 mL,260,12,vitamina ADE
+MED-005,Complejo B inyectable,Frasco 100 mL,130,15,"complejo B, vitamina B"
+MED-006,Borogluconato de calcio,Frasco 500 mL,160,8,"calcio, suero de calcio"
+MED-007,Albendazol oral,Frasco 1 L,420,7,"desparasitante tomado, albendazol"
+MED-008,Cicatrizante y repelente en aerosol,Lata 400 mL,190,20,"spray para heridas, matagusanos"
+MED-009,Electrolitos orales,Bolsa 1 kg,150,10,"electrolitos, suero oral"
+MED-010,Jeringa desechable 20 mL,Pieza,9,150,jeringa
+MED-011,Aguja hipodérmica calibre 18,Pieza,5,0,aguja
+FER-001,Alambre de púas calibre 15.5,Rollo 350 m,1150,12,"alambre de púas, alambre de cerca"

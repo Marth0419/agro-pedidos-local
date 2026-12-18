@@ -1,0 +1,7 @@
+{
+  "nota": "AJUSTES MODIFICABLES. Adaptan el agente a cada equipo. El código rechaza los valores fuera de rango.",
+  "modelo": "modelos/qwen-int4",
+  "dispositivo": "GPU",
+  "max_tokens": 220,
+  "dias_maximos_de_entrega": 60
+}

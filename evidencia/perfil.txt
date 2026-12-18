@@ -1,0 +1,7 @@
+Sistema:        Windows 11 · Python 3.14.10 · OpenVINO 2026.5.1
+RAM:            31.5 GB en total · 17.4 GB libres
+Disco libre:    812 GB
+Dispositivos que OpenVINO puede usar:
+  CPU   Intel(R) Core(TM) Ultra 7 258V
+  GPU   Intel(R) Arc(TM) 140V GPU (16GB) (iGPU) · memoria disponible para la gráfica: 16.4 GB
+  NPU   Intel(R) AI Boost

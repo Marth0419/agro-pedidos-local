@@ -1,0 +1,6 @@
+$ netstat -ano    (proceso del agente: 4172 · python.exe)
+
+   Ningún renglón es del agente: 0 puertos abiertos y 0 conexiones.
+
+Otros programas de esta computadora: 31 puertos escuchan en todas las interfaces (0.0.0.0) y 2 solo en 127.0.0.1.
+Son de Windows y de otras aplicaciones; ninguno lo abrió el agente.

@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "nota": "AJUSTES BLOQUEADOS. El agente compara este archivo con su huella antes de arrancar; si alguien lo cambia, no arranca.",
+  "red": {
+    "salida": "denegar",
+    "dominios_permitidos": [],
+    "abre_servidor": false,
+    "host_si_hubiera_servidor": "127.0.0.1"
+  },
+  "comandos_permitidos": [],
+  "skills_permitidas": ["cotizar-pedido", "registrar-preorden", "datos-cliente"],
+  "herramientas_permitidas": ["buscar_producto", "calcular_cotizacion", "consultar_cliente", "guardar_preorden"],
+  "requieren_aprobacion_humana": ["guardar_preorden"],
+  "ocultar_datos_personales": true,
+  "limites": {"caracteres_por_mensaje": 600, "productos_por_pedido": 10, "unidades_por_pedido": 100}
+}

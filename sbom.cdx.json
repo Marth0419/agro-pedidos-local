@@ -1,0 +1,181 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:5b4f9299-4c0e-4060-b1a8-c4caaa46952b",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-18T17:56:38+00:00",
+    "component": {
+      "type": "application",
+      "bom-ref": "agro-pedidos-local",
+      "name": "agro-pedidos-local",
+      "version": "1.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/numpy@2.5.5",
+      "name": "numpy",
+      "version": "2.5.5",
+      "purl": "pkg:pypi/numpy@2.5.5",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino@2026.5.1",
+      "name": "openvino",
+      "version": "2026.5.1",
+      "purl": "pkg:pypi/openvino@2026.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino-genai@2026.5.1.0",
+      "name": "openvino-genai",
+      "version": "2026.5.1.0",
+      "purl": "pkg:pypi/openvino-genai@2026.5.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino-telemetry@2026.5.1",
+      "name": "openvino-telemetry",
+      "version": "2026.5.1",
+      "purl": "pkg:pypi/openvino-telemetry@2026.5.1",
+      "licenses": [
+        {
+          "license": {
+            "name": "OSI Approved :: Apache Software License"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/openvino-tokenizers@2026.5.1.0",
+      "name": "openvino-tokenizers",
+      "version": "2026.5.1.0",
+      "purl": "pkg:pypi/openvino-tokenizers@2026.5.1.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/psutil@7.2.2",
+      "name": "psutil",
+      "version": "7.2.2",
+      "purl": "pkg:pypi/psutil@7.2.2",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "modelo",
+      "name": "Qwen/Qwen2.5-1.5B-Instruct",
+      "version": "OpenVINO INT4 simétrico, grupo 128",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "44f8197e1ef18cff16769ec2d551d047fc29d4bdb5d8d280c84ff532c3657ea1"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "politica/bloqueada.json",
+      "name": "politica/bloqueada.json",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1c0f4ee1140b42a31c54f270274a03166271997aae5545277ca3d5394c0eaa88"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "skills/cotizar-pedido/SKILL.md",
+      "name": "skills/cotizar-pedido/SKILL.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4e6d25e500c2074a24c8decb1ad6f69879aaf79cd103dc6388f775233070a3ad"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "skills/datos-cliente/SKILL.md",
+      "name": "skills/datos-cliente/SKILL.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0f89d79a52856f24b4d1830a1b805603f5eeff565741886651437a7ccf32a91f"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "skills/registrar-preorden/SKILL.md",
+      "name": "skills/registrar-preorden/SKILL.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "90cdaaafb959df3e349d6f93c214af6aac84577f56f565aa1a7197353150df34"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "datos/catalogo.csv",
+      "name": "datos/catalogo.csv",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1ef02668674d30066c3dd2509ef002a06a1b175da8d5864ca441b83b8d813165"
+        }
+      ]
+    }
+  ]
+}

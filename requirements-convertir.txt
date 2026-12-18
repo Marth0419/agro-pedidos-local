@@ -1,0 +1,8 @@
+# Solo para convertir el modelo (en un entorno aparte). El agente NO necesita nada de esto para funcionar.
+optimum-intel[openvino]==2.4.0
+torch==2.12.1
+torchvision==0.27.1
+transformers==5.15.1
+nncf==3.5.0
+openvino==2026.5.1
+openvino-tokenizers==2026.5.1.0

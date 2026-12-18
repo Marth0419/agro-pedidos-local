@@ -1,0 +1,5 @@
+# Copia este archivo como .env SOLO si necesitas cambiar algo. Este agente no usa llaves ni contraseñas.
+# Carpeta del modelo (puede ser una ruta completa, por ejemplo C:\modelos\qwen-int4)
+AGRO_MODELO=modelos/qwen-int4
+# GPU, NPU o CPU
+AGRO_DISPOSITIVO=GPU

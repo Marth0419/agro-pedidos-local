@@ -1,0 +1,23 @@
+{
+  "nota": "DATOS SINTÉTICOS: nombres, teléfonos y domicilios inventados.",
+  "clientes": {
+    "C-01": {
+      "nombre": "Ramiro Ficticio",
+      "rancho": "Rancho El Ejemplo",
+      "telefono": "+52-33-5550-0101",
+      "domicilio": "Camino Inventado 11, Pueblo Ejemplo"
+    },
+    "C-02": {
+      "nombre": "Lupita Ficticia",
+      "rancho": "Rancho La Muestra",
+      "telefono": "+52-33-5550-0102",
+      "domicilio": "Brecha Imaginaria 22, Pueblo Ejemplo"
+    },
+    "C-03": {
+      "nombre": "Chuy Ficticio",
+      "rancho": "Rancho La Prueba",
+      "telefono": "+52-33-5550-0103",
+      "domicilio": "Vereda Simulada 33, Pueblo Ejemplo"
+    }
+  }
+}

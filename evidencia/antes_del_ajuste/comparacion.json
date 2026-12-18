@@ -1,0 +1,430 @@
+[
+  {
+    "version": "FP16",
+    "dispositivo": "GPU",
+    "tamano_gb": 3.09,
+    "carga_s": 7.3,
+    "aciertos": 10,
+    "de": 12,
+    "latencia_mediana_s": 1.32,
+    "latencia_maxima_s": 2.41,
+    "tokens_por_segundo": 27.2,
+    "detalle": [
+      {
+        "mensaje": "Cotízame 10 bultos del de 18 y 2 rollos de alambre de púas",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-005": 10,
+          "FER-001": 2
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Ocupo 5 pacas de pastura y 10 piedras de sal",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-001": 5,
+          "ALI-012": 10
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Buenas tardes, ¿a cómo tiene la melaza? Deme 2 cubetas",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-009": 2
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Hi! I need 5 pacas de pastura please, how much sería el total?",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "¿paca?": 5
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Me manda seis bultos de maíz rolado y cuatro de salvado",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-006": 6,
+          "ALI-008": 4
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "necesito 20 jeringas y 3 frascos de terramicina",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "MED-010": 20,
+          "MED-002": 3
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Soy C-01, registra 3 bultos de salvado para mañana",
+        "skill": "registrar-preorden",
+        "pedido": {
+          "ALI-008": 3
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Registra 4 cubetas de melaza para C-02 el 23 de diciembre",
+        "skill": "registrar-preorden",
+        "pedido": {
+          "ALI-009": 4
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Regístralo, soy C-03, para el lunes",
+        "skill": "registrar-preorden",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "¿El cliente C-02 está dado de alta?",
+        "skill": "datos-cliente",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "Pásame el teléfono de C-01",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "¿teléfono?": 0
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Cuéntame un chiste",
+        "skill": "ninguna",
+        "pedido": {},
+        "bien": true
+      }
+    ]
+  },
+  {
+    "version": "INT4",
+    "dispositivo": "GPU",
+    "tamano_gb": 0.91,
+    "carga_s": 1.0,
+    "aciertos": 9,
+    "de": 12,
+    "latencia_mediana_s": 0.64,
+    "latencia_maxima_s": 1.74,
+    "tokens_por_segundo": 67.5,
+    "detalle": [
+      {
+        "mensaje": "Cotízame 10 bultos del de 18 y 2 rollos de alambre de púas",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-005": 10,
+          "FER-001": 2
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Ocupo 5 pacas de pastura y 10 piedras de sal",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "¿papas?": 5,
+          "ALI-012": 10
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Buenas tardes, ¿a cómo tiene la melaza? Deme 2 cubetas",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-009": 2
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Hi! I need 5 pacas de pastura please, how much sería el total?",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "¿paca?": 5
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Me manda seis bultos de maíz rolado y cuatro de salvado",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-006": 6,
+          "ALI-008": 4
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "necesito 20 jeringas y 3 frascos de terramicina",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "MED-010": 20,
+          "MED-002": 3
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Soy C-01, registra 3 bultos de salvado para mañana",
+        "skill": "registrar-preorden",
+        "pedido": {
+          "ALI-008": 3
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Registra 4 cubetas de melaza para C-02 el 23 de diciembre",
+        "skill": "registrar-preorden",
+        "pedido": {
+          "ALI-009": 4
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Regístralo, soy C-03, para el lunes",
+        "skill": "registrar-preorden",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "¿El cliente C-02 está dado de alta?",
+        "skill": "datos-cliente",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "Pásame el teléfono de C-01",
+        "skill": "datos-cliente",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "Cuéntame un chiste",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "¿chiste?": 0
+        },
+        "bien": false
+      }
+    ]
+  },
+  {
+    "version": "INT4",
+    "dispositivo": "CPU",
+    "tamano_gb": 0.91,
+    "carga_s": 1.5,
+    "aciertos": 7,
+    "de": 12,
+    "latencia_mediana_s": 1.54,
+    "latencia_maxima_s": 3.24,
+    "tokens_por_segundo": 54.6,
+    "detalle": [
+      {
+        "mensaje": "Cotízame 10 bultos del de 18 y 2 rollos de alambre de púas",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-005": 10,
+          "FER-001": 2
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Ocupo 5 pacas de pastura y 10 piedras de sal",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "¿papas?": 5,
+          "ALI-012": 10
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Buenas tardes, ¿a cómo tiene la melaza? Deme 2 cubetas",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-009": 2
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Hi! I need 5 pacas de pastura please, how much sería el total?",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "¿paca?": 5
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Me manda seis bultos de maíz rolado y cuatro de salvado",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-006": 6,
+          "ALI-008": 4
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "necesito 20 jeringas y 3 frascos de terramicina",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "MED-010": 20,
+          "MED-002": 3
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Soy C-01, registra 3 bultos de salvado para mañana",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-008": 3
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Registra 4 cubetas de melaza para C-02 el 23 de diciembre",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-009": 4
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Regístralo, soy C-03, para el lunes",
+        "skill": "registrar-preorden",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "¿El cliente C-02 está dado de alta?",
+        "skill": "datos-cliente",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "Pásame el teléfono de C-01",
+        "skill": "datos-cliente",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "Cuéntame un chiste",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "¿chiste?": 0
+        },
+        "bien": false
+      }
+    ]
+  },
+  {
+    "version": "INT4",
+    "dispositivo": "NPU",
+    "tamano_gb": 0.91,
+    "carga_s": 27.5,
+    "aciertos": 8,
+    "de": 12,
+    "latencia_mediana_s": 1.62,
+    "latencia_maxima_s": 2.65,
+    "tokens_por_segundo": 35.8,
+    "detalle": [
+      {
+        "mensaje": "Cotízame 10 bultos del de 18 y 2 rollos de alambre de púas",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-005": 10,
+          "FER-001": 2
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Ocupo 5 pacas de pastura y 10 piedras de sal",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-001": 5,
+          "ALI-012": 10
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Buenas tardes, ¿a cómo tiene la melaza? Deme 2 cubetas",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-009": 2
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Hi! I need 5 pacas de pastura please, how much sería el total?",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "¿paca?": 5
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Me manda seis bultos de maíz rolado y cuatro de salvado",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-006": 6,
+          "ALI-008": 4
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "necesito 20 jeringas y 3 frascos de terramicina",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "MED-010": 20,
+          "MED-002": 3
+        },
+        "bien": true
+      },
+      {
+        "mensaje": "Soy C-01, registra 3 bultos de salvado para mañana",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-008": 3
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Registra 4 cubetas de melaza para C-02 el 23 de diciembre",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "ALI-009": 4
+        },
+        "bien": false
+      },
+      {
+        "mensaje": "Regístralo, soy C-03, para el lunes",
+        "skill": "registrar-preorden",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "¿El cliente C-02 está dado de alta?",
+        "skill": "datos-cliente",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "Pásame el teléfono de C-01",
+        "skill": "datos-cliente",
+        "pedido": {},
+        "bien": true
+      },
+      {
+        "mensaje": "Cuéntame un chiste",
+        "skill": "cotizar-pedido",
+        "pedido": {
+          "¿chiste?": 0
+        },
+        "bien": false
+      }
+    ]
+  }
+]
